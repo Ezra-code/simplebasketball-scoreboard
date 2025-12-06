@@ -1,0 +1,44 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cursed Timer Ulil', sans-serif;
+}
+.container{
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    text-align: center;
+    background-color: #1b234a;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-around;
+
+}
+
+h2{
+    color: #ffffff;
+    margin-bottom: 10px;
+    font-family: sans-serif;
+    font-size: 50px;
+    font-weight: bold;
+}
+h1{
+    color: #fa506f;
+    font-size: 80px;
+    background: #080001;
+    text-align: center;
+    padding: 10px 20px;
+}
+button{
+    padding: 8px 16px;
+    font-size: 20px;
+    margin: 6px;
+    border: 1px solid #9aabd9;
+    border-radius: 5px;
+    color: #9aabd9;
+    cursor: pointer;
+    background-color: #1b234a;
+    font-family: 'Cursed Timer Ulil', sans-serif;
+}
